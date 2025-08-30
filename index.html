@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Olga Muñoz</title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Mi Portafolio digital</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#acerca">Acerca de</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>¡Hola! Soy Olga Muñoz</h1>
+                <p>Desarrolladora Web apasionada por crear experiencias digitales increíbles</p>
+                <a href="#contacto" class="cta-button">¡Contáctame!</a>
+            </div>
+        </section>
+
+        <!-- Acerca de Mí -->
+        <section id="acerca" class="about">
+            <div class="container">
+                <h2 class="section-title fade-in">Acerca de Mí</h2>
+                <div class="about-content fade-in">
+                    <div class="profile-image"></div>
+                    <div class="about-text">
+                        <h3>Desarrolladora Creativa</h3>
+                        <p>Soy una desarrolladora web con pasión por crear interfaces de usuario atractivas y funcionales. Me especializo en HTML, CSS y JavaScript, y siempre estoy buscando aprender nuevas tecnologías y mejorar mis habilidades.</p>
+                        <p>Mi objetivo es crear sitios web que no sólo se vean bien, sino que también brinden una excelente experiencia de usuario. Me encanta el diseño responsivo y la accesibilidad web. Cuando no estoy programando, me gusta leer sobre las últimas tendencias en desarrollo web y practicar nuevos frameworks y contribuir a proyectos de código abierto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades">
+            <div class="container">
+                <h2 class="section-title fade-in">Mis Habilidades</h2>
+                <div class="skills-grid fade-in">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML5</span>
+                            <span class="skill-percentage" data-percentage="90">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress html" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>CSS</span>
+                            <span class="skill-percentage" data-percentage="85">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress css" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span class="skill-percentage" data-percentage="80">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress js" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Responsive Design</span>
+                            <span class="skill-percentage" data-percentage="95">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress responsive" data-width="95"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="projects">
+            <div class="container">
+                <h2 class="section-title fade-in">Mis Proyectos</h2>
+                <div class="projects-grid fade-in">
+                    <div class="project-card" onclick="openProjectModal('proyecto1')">
+                        <div class="project-image">🌐</div>
+                        <div class="project-content">
+                            <h3>Sitio Web Corporativo</h3>
+                            <p>Un sitio web moderno y responsivo para una empresa local, desarrollado con HTML, CSS y JavaScript vanilla.</p>
+                            <a href="#" class="project-link">Ver proyecto →</a>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="openProjectModal('proyecto2')">
+                        <div class="project-image">📱</div>
+                        <div class="project-content">
+                            <h3>Aplicación Web Interactiva</h3>
+                            <p>Una aplicación web que permite gestionar tareas diarias con funcionalidades avanzadas de JavaScript.</p>
+                            <a href="#" class="project-link">Ver proyecto →</a>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="openProjectModal('proyecto3')">
+                        <div class="project-image">🎨</div>
+                        <div class="project-content">
+                            <h3>Landing Page Creativa</h3>
+                            <p>Una página de aterrizaje con animaciones CSS avanzadas y efectos de parallax implementados con JavaScript.</p>
+                            <a href="#" class="project-link">Ver proyecto →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title fade-in">Contáctame</h2>
+                <div class="contact-content fade-in">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>mluciaquintero3@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+57 3506324561</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Cali, Colombia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="success-message" id="successMessage">
+                            ¡Mensaje enviado correctamente! Te contactaré pronto.
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                            <div class="error-message">Por favor, ingresa tu nombre</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message">Por favor, ingresa un email válido</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                            <div class="error-message">Por favor, escribe tu mensaje</div>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="GitHub">🐱</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+        <p>&copy; 2025 Mi Portafolio. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Modal para proyectos -->
+    <div id="projectModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 15px; max-width: 500px; margin: 2rem;">
+            <h3 id="modalTitle">Título del Proyecto</h3>
+            <p id="modalDescription">Descripción detallada del proyecto...</p>
+            <button onclick="closeProjectModal()" style="background: var(--accent-color); color: white; border: none; padding: 10px 20px; border-radius: 5px; margin-top: 1rem; cursor: pointer;">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
